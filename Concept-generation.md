@@ -38,3 +38,17 @@ Book Stacking Machine – Possible Design Solutions
 | Book Lifting | Lead screw lift | Scissor lift | Rack and pinion | Vertical slider |
 | Book Holding | Clamp arms | Platform support | Side frames | Stopper plate |
 | Book Stacking | Gravity stacking | Servo push plate | Rotating platform | Drop stacking tube |
+
+
+### 4.4 Generated concepts
+ Concept Design – Book Stacking Machine
+
+| Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+|---|---|---|---|---|---|
+| 1 | Book Input | Manual slot | Sliding tray | Gravity chute | Small conveyor |
+| 2 | Book Movement | Conveyor belt | Roller system | Motorized belt | Sliding plate |
+| 3 | Book Alignment | Side guide rails | V-shape channel | Adjustable walls | Funnel guide |
+| 4 | Book Lifting | Lead screw lift | Rack and pinion | Scissor lift | Vertical slider |
+| 5 | Book Holding | Platform support | Clamp arms | Stopper plate | Side frames |
+| 6 | Book Stacking | Gravity stacking | Servo push plate | Rotating platform | Drop stacking tube |
+| 7 | Book Output / Stack Removal | Sliding output tray | Motorized pusher | Tilting platform | Gravity drop chute |
