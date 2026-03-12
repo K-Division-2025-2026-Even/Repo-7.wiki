@@ -24,10 +24,10 @@ Activity 1 – TEAM 5
 
 
 
-###4.2 Function Tree
+### 4.2 Function Tree
 ![WhatsApp Image 2026-03-10 at 12 01 46 PM](https://github.com/user-attachments/assets/32a37b96-0f5c-415b-9029-1650190bfb0f)
 
-###4.3 Morphological chart
+### 4.3 Morphological chart
 Book Stacking Machine – Possible Design Solutions
 
 | Function | Option 1 | Option 2 | Option 3 | Option 4 |
