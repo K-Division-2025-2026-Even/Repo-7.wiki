@@ -22,3 +22,5 @@
 | 17 | Machine should work consistently | Ensure proper alignment mechanism |
 | 18 | Machine should be easy to maintain | Design removable parts |
 | 19 | Machine should be portable | Design lightweight frame |
+4.2 Function Tree
+![WhatsApp Image 2026-03-10 at 12 01 46 PM](https://github.com/user-attachments/assets/32a37b96-0f5c-415b-9029-1650190bfb0f)
