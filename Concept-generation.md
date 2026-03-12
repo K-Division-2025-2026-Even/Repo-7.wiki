@@ -29,17 +29,13 @@
 ![WhatsApp Image 2026-03-10 at 12 01 46 PM](https://github.com/user-attachments/assets/32a37b96-0f5c-415b-9029-1650190bfb0f)
 
 4.3 Morphological chart
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-Book Input | Manual slot | Sliding tray | Small conveyor | Gravity chute |  
--- | -- | -- | -- | -- | --
-Book Movement | Conveyor belt | Roller system | Sliding plate | Motorized belt |  
-Book Alignment | Side guide rails | Adjustable walls | Funnel guide | V-shape channel |  
-Book Lifting | Lead screw lift | Scissor lift | Rack and pinion | Vertical slider |  
-Book Holding | Clamp arms | Platform support | Side frames | Stopper plate |  
-Book Stacking | Gravity stacking | Servo push plate | Rotating platform | Drop stacking tube |  
+### Book Stacking Machine – Possible Design Solutions
 
-<!--EndFragment-->
-</body>
-</html>
+| Function | Option 1 | Option 2 | Option 3 | Option 4 |
+|---|---|---|---|---|
+| Book Input | Manual slot | Sliding tray | Small conveyor | Gravity chute |
+| Book Movement | Conveyor belt | Roller system | Sliding plate | Motorized belt |
+| Book Alignment | Side guide rails | Adjustable walls | Funnel guide | V-shape channel |
+| Book Lifting | Lead screw lift | Scissor lift | Rack and pinion | Vertical slider |
+| Book Holding | Clamp arms | Platform support | Side frames | Stopper plate |
+| Book Stacking | Gravity stacking | Servo push plate | Rotating platform | Drop stacking tube |
