@@ -1,6 +1,5 @@
-### Activity 1 – TEAM 5
-4.1 Establishing functions
-
+### 4.1 Establishing functions
+Activity 1 – TEAM 5
 | No. | Functions from User Perspective | Functions from Designer Perspective |
 |----|---------------------------------|------------------------------------|
 | 1 | User should be able to place books easily | Provide an input slot or guide channel |
