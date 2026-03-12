@@ -1,4 +1,5 @@
 ### Activity 1 – TEAM 5
+4.1 Establishing functions
 
 | No. | Functions from User Perspective | Functions from Designer Perspective |
 |----|---------------------------------|------------------------------------|
