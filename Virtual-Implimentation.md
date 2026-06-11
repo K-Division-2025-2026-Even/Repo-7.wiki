@@ -7,6 +7,7 @@
 ## 3D PARTS
 
 ###sidewalls
+
 <img width="1823" height="946" alt="Screenshot 2026-06-11 193640" src="https://github.com/user-attachments/assets/34969376-859a-4614-a7ae-80dccf073297" />
 
 ### bar for pins
