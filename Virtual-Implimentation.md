@@ -3,14 +3,12 @@
 <img width="1280" height="825" alt="5635d700-7136-4b99-8955-ac3d697cc1df" src="https://github.com/user-attachments/assets/28da5478-e866-4c9c-b2f0-921fc4d6ba75" />
 # 3D MODELLING
 ## 3D PARTS
-
 ###sidewalls
 <img width="1823" height="946" alt="Screenshot 2026-06-11 193640" src="https://github.com/user-attachments/assets/34969376-859a-4614-a7ae-80dccf073297" />
-
-###bar for pins
+### bar for pins
 <img width="1299" height="871" alt="Screenshot 2026-06-11 193648" src="https://github.com/user-attachments/assets/b63135ab-b495-4b38-bd22-28f8ee00f222" />
 
-###pins
+### pins
 <img width="1684" height="915" alt="Screenshot 2026-06-11 193730" src="https://github.com/user-attachments/assets/a8d40cae-0dea-4a74-8a60-3403001c21f1" />
 
 ### plate
