@@ -2,7 +2,9 @@
 <img width="1280" height="870" alt="a292efee-5cde-4457-aa67-7e31c2e6b724" src="https://github.com/user-attachments/assets/5b9fad94-e075-4b20-a79a-398ef7e0920c" />
 <img width="1280" height="825" alt="5635d700-7136-4b99-8955-ac3d697cc1df" src="https://github.com/user-attachments/assets/28da5478-e866-4c9c-b2f0-921fc4d6ba75" />
 # 3D MODELLING
+
 ## 3D PARTS
+
 ###sidewalls
 <img width="1823" height="946" alt="Screenshot 2026-06-11 193640" src="https://github.com/user-attachments/assets/34969376-859a-4614-a7ae-80dccf073297" />
 ### bar for pins
